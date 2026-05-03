@@ -1,0 +1,11 @@
+max_calls_per_subagent: 20
+max_depth: 3
+truncate_len: 2000
+primary_agent: "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+sub_agent: "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+max_money_spent: 1.0
+max_completion_tokens: 50000
+max_prompt_tokens: 200000
+# API retry / timeout
+api_max_retries: 3
+api_timeout_ms: 30000

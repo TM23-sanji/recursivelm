@@ -1,0 +1,6 @@
+/logs/
+/tui_log_viewer/node_modules/
+/tui_log_viewer/bun.lockb
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec deno run --allow-read --allow-env --allow-net --allow-sys=hostname,osRelease --allow-write src/view_logs.ts "$@"
